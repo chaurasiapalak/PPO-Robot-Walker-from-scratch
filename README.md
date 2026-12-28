@@ -34,6 +34,7 @@ At `~512K` steps, PPO finds a classic local optimum: locking both legs together 
 <!-- Drag and drop video_5.mp4 here on GitHub -->
 
 ![PPO v1 Training Curve](plots/walker_ppo.png)
+https://github.com/user-attachments/assets/70891ce4-afc2-4bae-83b6-dac2cd6e4fc8
 
 ---
 
