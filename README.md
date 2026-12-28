@@ -20,7 +20,7 @@ Instead of relying on high-level RL libraries like Stable-Baselines3, the full p
 
 ## Visual Progression
 
-### 1. Warmup: `InvertedPendulum-v5` (Actor-Critic)
+### 1. Warmup: `CartPole-v1 (REINFORCE)` (Actor-Critic)
 Continuous control sanity check before scaling up to a 6-joint bipedal robot: the agent keeps the pole upright for the full `10 s` clip.
 
 <!-- Drag and drop video_1.mp4 here on GitHub -->
