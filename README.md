@@ -136,9 +136,10 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
 pip install torch gymnasium[mujoco] matplotlib numpy
+```
 
 **Run training and experiments:**
-```
+
 
 ```powershell
 # Train PPO v2 on Walker2d-v5 (~15-25 min on laptop CPU)
