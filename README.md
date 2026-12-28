@@ -20,8 +20,8 @@ Instead of relying on high-level RL libraries like Stable-Baselines3, the full p
 
 ## Visual Progression
 
-### 1. Warmup: `CartPole-v1 (REINFORCE)` (Actor-Critic)
-Continuous control sanity check before scaling up to a 6-joint bipedal robot: the agent keeps the pole upright for the full `10 s` clip.
+### 1. Warmup: `CartPole-v1` (REINFORCE)
+Policy-gradient sanity check on discrete control before scaling up to a 6-joint continuous bipedal robot: the agent keeps the pole upright for the full `10 s` clip.
 
 <!-- Drag and drop video_1.mp4 here on GitHub -->
 https://github.com/user-attachments/assets/10aabc3d-44e9-4130-b13e-28b129e1b885
@@ -104,7 +104,7 @@ https://github.com/user-attachments/assets/d16ab80c-0974-4c4d-a685-599c39f459ac
 ## Repository Structure
 
 ```text
-walker-rl/
+PPO-Robot-Walker-from-scratch/
 ├── step2_reinforce.py            # REINFORCE policy gradient baseline
 ├── step3_actor_critic.py         # Actor-Critic on InvertedPendulum-v5
 ├── step4_ppo.py                  # Early PPO exploration
@@ -128,6 +128,7 @@ walker-rl/
 
 Clone the repository, activate a virtual environment, and run any stage:
 
+ ```powershell
 git clone https://github.com/chaurasiapalak/PPO-Robot-Walker-from-scratch.git
 cd PPO-Robot-Walker-from-scratch
 
@@ -137,6 +138,7 @@ python -m venv .venv
 pip install torch gymnasium[mujoco] matplotlib numpy
 
 **Run training and experiments:**
+```
 
 ```powershell
 # Train PPO v2 on Walker2d-v5 (~15-25 min on laptop CPU)
