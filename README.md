@@ -65,6 +65,8 @@ Standing rigidly upright (`~1.2 m` tall) yields roughly `~4.0` points per tick (
 
 ![Specification Gaming: Proxy Reward vs Distance Walked](plots/walker_reward_hacking.png)
 
+https://github.com/user-attachments/assets/d16ab80c-0974-4c4d-a685-599c39f459ac
+
 > **Key takeaway:** Optimizing a misspecified proxy produces an impressive training curve on paper while failing the true objective. Logging an unoptimized held-out metric (`distance_walked`) and watching actual rollouts caught the failure immediately.
 
 ---
