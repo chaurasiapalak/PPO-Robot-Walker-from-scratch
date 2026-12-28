@@ -34,6 +34,7 @@ At `~512K` steps, PPO finds a classic local optimum: locking both legs together 
 <!-- Drag and drop video_5.mp4 here on GitHub -->
 
 ![PPO v1 Training Curve](plots/walker_ppo.png)
+
 https://github.com/user-attachments/assets/70891ce4-afc2-4bae-83b6-dac2cd6e4fc8
 
 ---
@@ -44,6 +45,8 @@ Adding running reward normalization (`NormalizeReward` with `RecordEpisodeStatis
 <!-- Drag and drop video_6.mp4 here on GitHub -->
 
 ![PPO v2 Training Curve](plots/walker_ppo_v2.png)
+
+https://github.com/user-attachments/assets/74f8fcc4-8574-489a-8afe-22106e7515be
 
 * **Note on variance:** The faded blue curve tracks individual rollout averages (spiking past `~4,500–4,600`), while the orange 20-episode rolling average peaks near `~3,600` around Update `340` and stabilizes around `~2,700–3,100` through Update `600`.
 
