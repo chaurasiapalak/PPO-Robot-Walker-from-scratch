@@ -128,15 +128,13 @@ walker-rl/
 
 Clone the repository, activate a virtual environment, and run any stage:
 
-```powershell
-git clone [https://github.com/chaurasiapalak/walker-rl.git](https://github.com/chaurasiapalak/walker-rl.git)
-cd walker-rl
+git clone https://github.com/chaurasiapalak/PPO-Robot-Walker-from-scratch.git
+cd PPO-Robot-Walker-from-scratch
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
 pip install torch gymnasium[mujoco] matplotlib numpy
-```
 
 **Run training and experiments:**
 
