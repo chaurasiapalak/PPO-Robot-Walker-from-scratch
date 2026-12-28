@@ -1,0 +1,12 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Videos (already embedded in README via GitHub)
+videos/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.meta.json
