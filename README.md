@@ -24,6 +24,7 @@ Instead of relying on high-level RL libraries like Stable-Baselines3, the full p
 Continuous control sanity check before scaling up to a 6-joint bipedal robot: the agent keeps the pole upright for the full `10 s` clip.
 
 <!-- Drag and drop video_1.mp4 here on GitHub -->
+https://github.com/user-attachments/assets/10aabc3d-44e9-4130-b13e-28b129e1b885
 
 ---
 
